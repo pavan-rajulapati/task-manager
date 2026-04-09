@@ -42,7 +42,7 @@ npx prisma generate
 
 ## Image preview
 
-![preview image](./frontend/public/assets/preview.png) 
+![preview image](./frontend/src/assets/preview.png) 
 
 ## Assumptions & Trade-offs
 
