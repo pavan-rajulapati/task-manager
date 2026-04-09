@@ -40,4 +40,13 @@ npx prisma generate
   - Install dependencies:  ```npm install```
   - Start the React app:  ``` npm start```
 
+## Image preview
+
+![preview image](./frontend/public/assets/preview.png) 
+
+## Assumptions & Trade-offs
+
+- **Assumption:** The application is intended for local use or a single user demo
+- **Trade-off:** Used **Prisma** instead of raw SQL.
+- **Trade-off:** Implemented **client-side filtering** for task statuses to provide an instant UI response, assuming the task list remains under a few hundred items.
 
