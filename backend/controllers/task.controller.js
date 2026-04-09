@@ -1,7 +1,6 @@
 const { prisma } = require("../lib/prisma");
 
 
-// CREATE TASK
 exports.createTask = async (req, res) => {
     try {
         const { title } = req.body;
@@ -22,7 +21,6 @@ exports.createTask = async (req, res) => {
     }
 };
 
-// GET ALL TASKS
 exports.getTasks = async (req, res) => {
     try {
         const tasks = await prisma.task.findMany({
@@ -35,7 +33,6 @@ exports.getTasks = async (req, res) => {
     }
 };
 
-// UPDATE TASK (toggle or edit)
 exports.updateTask = async (req, res) => {
     try {
         const id = parseInt(req.params.id);
@@ -56,7 +53,6 @@ exports.updateTask = async (req, res) => {
     }
 };
 
-// DELETE TASK
 exports.deleteTask = async (req, res) => {
     try {
         const id = parseInt(req.params.id);
